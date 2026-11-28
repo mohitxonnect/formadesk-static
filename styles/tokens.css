@@ -1,0 +1,25 @@
+:root {
+  color-scheme: light;
+  --ink: #262a25;
+  --ink-soft: #41443d;
+  --paper: #f4f1e9;
+  --paper-bright: #fbfaf6;
+  --paper-deep: #e8e4da;
+  --walnut: #745039;
+  --walnut-dark: #4a3528;
+  --brass: #bb925f;
+  --brass-light: #d3ac78;
+  --sage: #d8ddd2;
+  --muted: #77786f;
+  --line: rgba(38, 42, 37, 0.16);
+  --line-light: rgba(255, 255, 255, 0.2);
+  --font-body: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --content-width: 1320px;
+  --page-gutter: clamp(1.125rem, 5.2vw, 5.25rem);
+  --section-space: clamp(4.5rem, 9.5vw, 9rem);
+  --radius-sm: 0.4rem;
+  --radius-md: 0.8rem;
+  --shadow-card: 0 22px 60px rgba(37, 38, 33, 0.09);
+  --ease-out: cubic-bezier(0.2, 0.75, 0.25, 1);
+}
